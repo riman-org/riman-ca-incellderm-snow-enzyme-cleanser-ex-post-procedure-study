@@ -860,5 +860,9 @@
       ],
       "conclusion": "En conclusion, le Snow Enzyme Cleanser EX de RIMAN Skincare (INCELLDERM) démontre une performance clinique exceptionnelle dans la stabilisation des barrières cutanées fragiles post-procédure, comme en témoignent une approbation de sécurité de 97,0 % pour ses ingrédients principaux et un taux de satisfaction de 86,5 % pour la douceur de la texture. La formulation, utilisant la technologie brevetée Propolis Biosome-Pro et l'enzyme papaïne, répond avec succès aux besoins spécifiques des consommateurs canadiens confrontés à des microclimats hivernaux sévères, atteignant une récupération rapide de l'hydratation en 1 à 3 minutes pour la majorité des utilisateurs. Cependant, le NPS négatif (-1,0) et la forte prévalence de réponses passives indiquent que la qualité supérieure du produit seule est insuffisante pour la domination du marché. Les interventions stratégiques doivent prioriser la résolution des goulets d'étranglement de distribution, car 95,5 % des répondants citent la disponibilité limitée comme obstacle principal. De plus, combler le déficit de connaissances concernant la technologie propriétaire—actuellement reconnue par seulement 19,0 % des utilisateurs comme facteur clé—est essentiel pour justifier le niveau de prix et élever le plaidoyer de marque. En exploitant les canaux B2B grâce à une formation professionnelle renforcée et à la distribution d'échantillons, RIMAN peut transformer les propriétaires de cliniques satisfaits en avocats puissants, améliorant ainsi le score net de promoteurs global et consolidant une position plus forte dans le paysage compétitif de la dermo-cosmétique canadienne."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
